@@ -1,6 +1,6 @@
 import unittest
 
-from app import add, subtract, multiply
+from app import add, divide, subtract, multiply
 
 
 class TestCalculator(unittest.TestCase):
@@ -13,6 +13,9 @@ class TestCalculator(unittest.TestCase):
 
     def test_multiply(self):
         self.assertEqual(multiply(5, 5), 25)
+
+    def test_divide(self):
+        self.assertEqual(divide(10, 2), 5)
 
 
 if __name__ == "__main__":
